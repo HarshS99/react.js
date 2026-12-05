@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+.next/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env.local
+api-gateway/data/store.json
+agent-service/knowledge/user_docs.json
+__pycache__/
+*.pyc
+.DS_Store
+assignment_response.md
